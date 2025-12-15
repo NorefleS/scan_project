@@ -1,0 +1,331 @@
+.header {
+    display: flex;
+    align-items: center;
+    margin-bottom: 69px;
+    padding-left: 60px;
+    padding-right: 60px;
+    height: 93px;
+    position: relative;
+    z-index: 1;
+}
+
+.scanLogo {
+    position: absolute;
+}
+
+.burgerActive {
+    background-color: #029491;
+}
+
+.navigation {
+    margin-left: 542px;
+}
+
+.list {
+    display: flex;
+    gap: 49px;
+    list-style: none;
+}
+
+.link {
+    font-weight: 400;
+    font-size: 14px;
+    color: #000;
+    text-decoration: none;
+}
+
+.loginLogoutBlock {
+    margin-left: 128px;
+    position: absolute;
+    right: 60px;
+}
+
+.burgerMenuBtn {
+    display: none;
+    width: 25px;
+    height: 25px;
+    background-color: #fff;
+    border: none;
+}
+
+.burgerMenuBtnInactive {
+    background-color: #fff;
+}
+
+.burgerMenuBtnActive {
+    background-color: #029491;
+}
+
+.burgerMenuBlock {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 75px;
+    width: 100%;
+    height: 450px;
+    padding-top: 36px;
+    padding-bottom: 77px;
+    background-color: #029491;
+    position: absolute;
+    top: 93px;
+    left: 0px;
+    box-sizing: border-box;
+    z-index: 1;
+}
+
+.burgerList {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 26px;
+    color: #fff;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.burgerListElement {
+    text-decoration: none;
+    color: #fff;
+}
+
+.burgerBtnBlock {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.burgerRegistrationBtn {
+    font-weight: 400;
+    font-size: 16px;
+    color: #fff;
+    border: none;
+    background-color: #029491;
+    opacity: 0.4;
+}
+
+.burgerLoginBtn {
+    width: 295px;
+    height: 51px;
+    font-weight: 500;
+    font-size: 20px;
+    color: #000;
+    border-radius: 5px;
+    border: none;
+    background-color: #7ce3e1;
+}
+
+.burgerImage {
+    position: absolute;
+    right: 0;
+}
+
+.registrationBlock {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 19px;
+    width: 414px;
+}
+
+.registrationBtn {
+    font-weight: 400;
+    font-size: 14px;
+    color: #000;
+    opacity: 0.4;
+    border: none;
+    background-color: #fff;
+}
+
+.loginBtn {
+    width: 65px;
+    height: 26px;
+    font-weight: 500;
+    font-size: 14px;
+    color: #000;
+    border: none;
+    border-radius: 5px;
+    background-color: #7ce3e1;
+}
+
+.loginBlock {
+    display: flex;
+    align-items: center;
+    gap: 128px;
+    position: relative;
+}
+
+.counterCompaniesBlock {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 7px;
+    width: 175px;
+    height: 63px;
+    padding: 14px 15px 18px 10px;
+    border-radius: 5px;
+    background-color: rgba(217, 217, 217, 0.3);;
+    box-sizing: border-box;
+}
+
+.loading {
+    animation: spin 1s linear infinite;
+    transform-origin: 50% 50%;
+}
+
+@keyframes spin {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}
+
+.companiesBlock {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+}
+
+.companiesSpan {
+    font-weight: 400;
+    font-size: 10px;
+    color: #000;
+    opacity: 0.4;
+}
+
+.countersBlock {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+}
+
+.usedCompaniesSpan {
+    font-weight: 700;
+    font-size: 14px;
+    color: #000;
+}
+
+.companyLimitSpan {
+    font-weight: 700;
+    font-size: 14px;
+    color: #8ac540;
+}
+
+.userBlock {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+
+.nameLogoutBtn {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 3px;
+}
+
+.userName {
+    font-weight: 400;
+    font-size: 14px;
+    color: #000;
+    opacity: 0.7;
+}
+
+.logoutBtn {
+    width: 31px;
+    height: 12px;
+    font-weight: 400;
+    font-size: 10px;
+    color: #000;
+    border: none;
+    background-color: #fff;
+    opacity: 0.4;
+}
+
+.userBlockMobile {
+    display: flex;
+    gap: 4px;
+}
+
+.error {
+    font-weight: 700;
+    font-size: 12px;
+    color: red;
+    text-align: center;
+    position: absolute;
+}
+
+@media (width > 1024px) {
+    .burgerMenuBlock {
+        display: none;
+    }
+
+    .header {
+        background-color: #fff;
+    }
+}
+
+@media (width < 1330px) {
+    .navigation {
+        display: none;
+    }
+}
+
+@media (width < 1025px) {
+    .userBlock {
+        display: none;
+    }
+
+    .burgerMenuBtn {
+        display: block;
+    }
+
+    .loginLogoutBlock {
+        margin-left: 0px;
+    }
+
+    .registrationDisplay {
+        display: none;
+    }
+
+    .registrationBlock {
+        display: none;
+    }
+}
+
+@media (width < 769px) {
+    .header {
+        padding: 14px;
+        margin-bottom: 20px;
+    }
+    
+    .loginBlock {
+        gap: 31px;
+    }
+
+    .counterCompaniesBlock {
+        width: 132px;
+        height: 75px;
+        padding: 5px 25px 5px 10px;
+        gap: 6px;
+    }
+
+    .companiesSpan {
+        font-size: 8px;
+    }
+
+    .companiesBlock {
+        flex-direction: column;
+        gap: 3px;
+    }
+
+    .countersBlock {
+        flex-direction: column;
+        gap: 3px;
+    }
+}
+
+@media (width < 426px) {
+    .loginLogoutBlock {
+        right: 26px;
+    }
+}

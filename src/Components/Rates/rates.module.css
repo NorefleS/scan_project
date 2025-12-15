@@ -1,0 +1,66 @@
+@font-face {
+    font-family: "Ferry";
+    src: url("../../../public/fonts/ferry_black.otf") format('opentype');
+}
+
+.rateTitleImageBlock {
+    margin-bottom: 108px;
+}
+
+.ratesBlockFlex {
+    display: flex;
+}
+
+.ratesBlock {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 37px;
+}
+
+.title_h2 {
+    margin: 0;
+    margin-bottom: 70px;
+    font-family: "Ferry", sans-serif;
+    font-weight: 900;
+    font-size: 45px;
+    color: #000;
+}
+
+.currentRate {
+    position: absolute;
+    top: 0;
+    right: 0;
+    margin-top: 12px;
+    margin-right: 10px;
+    padding: 3px 13px;
+    font-weight: 400;
+    font-size: 14px;
+    color: #fff;
+    border-radius: 10px;
+    background-color: #3ba5e0;
+}
+
+.currentRateActive {
+    display: block;
+}
+
+.currentRateInactive {
+    display: none;
+}
+
+@media (width <= 1025px) {
+    .ratesBlockFlex {
+        justify-content: center;
+    }
+
+    .ratesBlock {
+        width: 415px;
+    }
+
+    .title_h2 {
+        margin-bottom: 37px;
+        font-size: 28px;
+    }
+}

@@ -1,0 +1,107 @@
+@font-face {
+    font-family: "Ferry";
+    src: url("../../../public/fonts/ferry_black.otf") format('opentype');
+}
+
+.main {
+    padding-left: 60px;
+}
+
+.result_title {
+    display: flex;
+    gap: 215px;
+    margin-bottom: 127px;
+}
+
+.title_h2 {
+    margin: 0;
+    margin-bottom: 36px;
+    width: 509px;
+    font-family: "Ferry", sans-serif;
+    font-weight: 900;
+    font-size: 40px;
+    color: #000;
+}
+
+.title_description {
+    margin: 0;
+    width: 447px;
+    font-weight: 400;
+    font-size: 20px;
+    color: #000;
+}
+
+.imageBlock {
+    position: relative;
+}
+
+.resultImage {
+    position: absolute;
+    top: -44px;
+}
+
+.generalSummary {
+    margin-bottom: 107px;
+}
+
+.title_h3 {
+    margin: 0;
+    margin-bottom: 17px;
+    font-family: "Ferry", sans-serif;
+    font-weight: 900;
+    font-size: 30px;
+    color: #000;
+}
+
+.found {
+    font-weight: 400;
+    font-size: 18px;
+    color: #949494;
+}
+
+@media (width < 1440px) {
+    .main {
+        padding-left: 14px;
+    }
+
+    .result_title {
+        flex-direction: column;
+        gap: 21px;
+        margin-bottom: 60px;
+    }
+
+    .title_h2 {
+        font-size: 28px;
+    }
+
+    .title_h3 {
+        font-size: 28px;
+    }
+
+    .imageBlock {
+        width: 350px;
+        height: 234px;
+    }
+
+    .resultImage {
+        width: 350px;
+        height: 234px;
+        top: 0;
+    }
+}
+
+@media (width < 769px) {
+    .title_h2 {
+        width: auto;
+    }
+
+    .title_description {
+        width: auto;
+    }
+}
+
+@media (width < 426px) {
+    .main {
+        padding-left: 10px;
+    }
+}

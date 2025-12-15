@@ -1,0 +1,157 @@
+.form {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    width: 372px;
+}
+
+.labelBlock {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    position: relative;
+}
+
+.labelInputBlock {
+    display: flex;
+    gap: 20px;
+}
+
+.labelInput {
+    appearance: none;
+    width: 242px;
+    height: 43px;
+    padding-left: 22px;
+    border: 1px solid #c7c7c7;
+    border-radius: 5px;
+    box-shadow: 0 0 20px 0 rgba(0, 0, 0, 0.05);
+    background-color: #fff;
+    box-sizing: border-box;
+    cursor: pointer;
+}
+
+.labelBlock:first-child >.labelInput::placeholder {
+    padding-left: 72px;
+}
+
+.labelBlock:nth-child(3) >.labelInput::placeholder {
+    padding-left: 56px;
+}
+
+.datePickerInput {
+    width: 176px;
+    height: 43px;
+    padding-left: 17px;
+    border: 1px solid #c7c7c7;
+    border-radius: 5px;
+    box-shadow: 0 0 20px 0 rgba(0, 0, 0, 0.05);
+    background-color: #fff;
+    box-sizing: border-box;
+    cursor: pointer;
+}
+
+.datePickerInput::placeholder {
+    padding-left: 27px;
+}
+
+.labelBlock:nth-child(2) > .labelInput {
+    background-image: url("../../images/select-image.svg");
+    background-repeat: no-repeat;
+    background-position: 207px;
+}
+
+.inputWithArrow {
+    position: relative;
+    width: 100%;
+}
+
+.inputWithArrow::after {
+    content: "";
+    position: absolute;
+    right: 15px;
+    top: 20px;
+    width: 16px;
+    height: 16px;
+    background-image: url("../../images/select-image.svg");
+    background-size: contain;
+    background-repeat: no-repeat;
+    cursor: pointer;
+}
+
+.errorMessege {
+    font-weight: 400;
+    font-size: 14px;
+    color: #ff5959;
+    position: absolute;
+    bottom: -19px;
+}
+
+.errorMessegeDisplay {
+    display: block;
+}
+
+.errorMessegeNone {
+    display: none;
+}
+
+.labelBlock:first-child > .errorMessege {
+    left: 10%;
+}
+
+.labelBlock:nth-child(3) > .errorMessege {
+    left: 10%;
+}
+
+.labelBlock:nth-child(4) > .errorMessege {
+    left: 20%;
+}
+
+@media (width < 769px) {
+    .form {
+        align-items: center;
+    }
+
+    .labelInput {
+        width: 335px;
+    }
+
+    .labelBlock:nth-child(2) > .labelInput {
+        background-position: 301px;
+    }
+
+    .labelBlock:first-child > .errorMessege {
+        left: 25%;
+    }
+
+    .labelBlock:nth-child(3) > .errorMessege {
+        left: 30%;
+    }
+
+    .labelBlock:nth-child(4) > .errorMessege {
+        left: 25%;
+    }
+}
+
+@media (width < 426px) {
+    .labelInputBlock {
+        flex-direction: column;
+    }
+
+    .datePickerInput {
+        width: 335px;
+    }
+
+    .datePickerInput::placeholder {
+        padding-left: 124px;
+    }
+
+    .labelBlock:first-child >.labelInput::placeholder {
+        padding: 0;
+        padding-left: 123px;
+    }
+
+    .labelBlock:nth-child(3) >.labelInput::placeholder {
+        padding: 0;
+        padding-left: 101px;
+    }
+}

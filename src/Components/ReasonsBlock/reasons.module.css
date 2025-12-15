@@ -1,0 +1,92 @@
+.reasonsBlock {
+    margin-bottom: 70px;
+}
+
+.cardsBlockFlex {
+    display: flex;
+}
+
+.cardsArrowBlock {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+
+.cards {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.card {
+    width: 400px;
+    height: 225px;
+    padding: 22px 19px;
+    border-radius: 10px;
+    box-shadow: 0 0 20px 0 rgba(0, 0, 0, 0.2);
+    background: #fff;
+    z-index: 1;
+    box-sizing: border-box;
+}
+
+.cardDescription {
+    width: 313px;
+    font-weight: 400;
+    font-size: 18px;
+    color: #000;
+}
+
+.title_h2 {
+    margin: 0;
+    margin-bottom: 70px;
+    font-family: "Ferry", sans-serif;
+    font-weight: 900;
+    font-size: 45px;
+    color: #000;
+}
+
+.arrowBtn {
+    border: none;
+    background-color: #fff;
+}
+
+@media (width < 1025px) {
+    .cardsBlockFlex {
+        justify-content: center;
+    }
+}
+
+@media (width < 769px) {
+    .cardsBlockFlex {
+        width: 500px;
+    }
+
+    .card {
+        width: 320px;
+        height: 188px;
+        padding: 22px 16px 30px;
+    }
+}
+
+@media (width < 426px) {
+    .title_h2 {
+        width: 274px;
+        margin-bottom: 32px;
+        font-size: 28px;
+    }
+
+    .cardsBlockFlex {
+        width: 350px;
+    }
+
+    .card {
+        width: 278px;
+        height: 188px;
+        padding: 22px 16px 30px;
+    }
+
+    .cardDescription {
+        width: 230px;
+        font-size: 18px;
+    }
+}

@@ -1,0 +1,133 @@
+@font-face {
+    font-family: "Ferry";
+    src: url("../../../public/fonts/ferry_black.otf") format('opentype');
+}
+
+.main {
+    padding: 0px 60px 0px;
+    box-sizing: border-box;
+}
+
+.titleBlock {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 109px;
+}
+
+.requestDataBlock {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.title {
+    margin: 0;
+    width: 743px;
+    font-family: "Ferry", sans-serif;
+    font-weight: 900;
+    font-size: 60px;
+    text-transform: uppercase;
+    color: #000;
+}
+
+.titleInfo {
+    margin: 0;
+    margin-top: 20px;
+    width: 534px;
+    font-weight: 400;
+    font-size: 20px;
+    color: #000;
+}
+
+.requestBtn {
+    margin-top: 70px;
+    width: 335px;
+    height: 59px;
+    font-weight: 500;
+    font-size: 22px;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    background-color: #5970ff;
+}
+
+.imagesBlock {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 107px;
+}
+
+.requestBtnNone {
+    display: none;
+}
+
+@media (width < 1025px) {
+    .titleBlock {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .blueImage {
+        display: none;
+    }
+
+    .imagesBlock {
+        justify-content: center;
+    }
+
+    .manImage {
+        width: 400px;
+        height: 400px;
+    }
+}
+
+@media (width < 769px) {
+    .main {
+        padding: 14px;
+    }
+
+    .manImage {
+        width: 300px;
+        height: 300px;
+    }
+
+    .titleBlock {
+        justify-content: flex-start;
+        margin-bottom: 32px;
+    }
+
+    .titleImage {
+        width: 347px;
+        height: 342px;
+    }
+
+    .title {
+        width: 351px;
+        font-size: 28px;
+    }
+
+    .titleInfo {
+        width: 327px;
+        font-size: 18px;
+    }
+    
+    .imagesBlock {
+        margin-bottom: 80px;
+    }
+}
+
+@media (width < 376px) {
+    .manImage {
+        width: 300px;
+        height: 300px;
+    }
+
+    .titleImage {
+        width: 300px;
+    }
+
+    .imagesBlock {
+        width: 300px;
+
+    }
+}

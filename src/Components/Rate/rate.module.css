@@ -1,0 +1,220 @@
+.rate {
+    width: 415px;
+    height: 540px;
+    border-radius: 10px;
+    box-shadow: 0 0 20px 0 rgba(0, 0, 0, 0.2);
+    background: #fff;
+    box-sizing: border-box;
+}
+
+.rate:first-child {
+    border: 2px solid #ffb64f;
+}
+
+.rate:nth-child(2) {
+    border: 2px solid #7CE3E1;
+}
+
+.rate:last-child {
+    border: 2px solid #000;
+}
+
+.titleImageBlock {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 30px 10px 30px 30px;
+    height: 132px;
+    border-radius: 7px 7px 0 0;
+    box-sizing: border-box;
+    position: relative;
+    z-index: 1;
+}
+
+.rate:nth-child(1) > .titleImageBlock {
+    background-color: #ffb64f;
+}
+
+.rate:nth-child(2) > .titleImageBlock {
+    background-color: #7ce3e1;
+}
+
+.rate:nth-child(3) > .titleImageBlock {
+    background-color: #000
+}
+
+.title_h3 {
+    margin: 0;
+    margin-bottom: 10px;
+    font-weight: 500;
+    font-size: 30px;
+    color: #000;
+}
+
+.rate:nth-child(3) > .titleImageBlock > .titleRate > .title_h3,
+.rate:nth-child(3) > .titleImageBlock > .titleRate > .description {
+    color: #fff;
+}
+
+.description {
+    font-weight: 400;
+    font-size: 18px;
+    color: #000;
+}
+
+.beginnerImage {
+    position: absolute;
+    right: 15px;
+}
+
+.rateInfoBlock {
+    padding: 33px 19px 24px 30px;
+    position: relative;
+}
+
+.amountBlock {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 371px;
+    height: 68px;
+    margin-bottom: 59px;
+}
+
+.amount {
+    display: flex;
+    align-items: center;
+    gap: 19px;
+}
+
+.price {
+    font-weight: 500;
+    font-size: 30px;
+    color: #000;
+}
+
+.discount {
+    font-weight: 500;
+    font-size: 25px;
+    text-decoration: line-through;
+    color: #000;
+    opacity: 0.5;
+}
+
+.info {
+    font-weight: 400;
+    font-size: 18px;
+    color: #000;
+}
+
+.infoBlock {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 55px;
+}
+
+.infoDescription {
+    font-weight: 500;
+    font-size: 20px;
+    color: #000;
+}
+
+.rateList {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.li {
+    margin-left: 28px;
+    position: relative;
+}
+
+.li::before {
+    content: url("../../images/checkbox.svg");
+    position: absolute;
+    left: -36px;
+    margin-left: 8px;
+}
+
+.rateBtn {
+    width: 355px;
+    height: 59px;
+    font-weight: 400;
+    font-size: 20px;
+    border: none;
+    border-radius: 5px;
+}
+
+.rate:nth-child(n+2) > .rateInfoBlock > .rateBtn {
+    color: #fff;
+    background-color: #5970ff;
+}
+
+.rateBtnLogin {
+    color: #000;
+    background: #d2d2d2;
+}
+
+.rateBtnLogout {
+    color: #fff;
+    background-color: #5970ff;
+}
+
+@media (width <= 426px) {
+    .rate {
+        width: 335px;
+        height: 512px;
+    }
+
+    .amountBlock {
+        width: 273px;
+    }
+
+    .amount {
+        gap: 10px;
+    }
+
+    .rateBtn {
+        width: 286px;
+        height: 59px;
+    }
+
+    .title_h3 {
+        font-size: 20px;
+    }
+
+    .beginnerImage {
+        width: 59px;
+        height: 53px;
+        top: 13px;
+    }
+
+    .infoDescription {
+        font-size: 18px;
+    }
+
+    .description {
+        width: 273px;
+    }
+
+    .li {
+        font-size: 16px;
+    }
+
+    .infoBlock {
+        margin-bottom: 39px;
+    }
+
+    .titleImageBlock {
+        padding: 30px 24px 34px;
+    }
+
+    .rateInfoBlock {
+        padding: 20px 24px 30px;
+    }
+}
